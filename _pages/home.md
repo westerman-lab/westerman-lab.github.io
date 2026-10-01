@@ -10,7 +10,7 @@ redirect_from:
 
 **Why do people respond differently to the same diet or lifestyle behavior, and what is the genetic and molecular basis for that variability?**
 
-The Westerman Lab sits at the intersection of genetic epidemiology and precision cardiometabolic disease prevention. We develop and apply methods for gene-environment interaction (GxE) analysis in large-scale population datasets, and use them to understand how individuals respond differently to lifestyle factors and other modifiable exposures. Current projects have a particular focus on both omega-3 fatty acids and adiposity as exposures.
+Our research group (led by PI Kenneth Westerman) sits at the intersection of genetic epidemiology and precision cardiometabolic disease prevention. We develop and apply methods for gene-environment interaction (GxE) analysis in large-scale population datasets, and use them to understand how individuals respond differently to lifestyle factors and other modifiable exposures. Current applied projects have a particular focus on both omega-3 fatty acids and adiposity as exposures.
 
 <!-- A wide left-to-right figure cannot reflow, so on narrow screens it scrolls
      inside this wrapper rather than shrinking its labels into illegibility. -->
