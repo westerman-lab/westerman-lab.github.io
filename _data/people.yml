@@ -39,6 +39,11 @@ members:
     image: "cale_mendall_headshot.jpg"
     blurb: ""
 
+  - name: "Hemi Babu"
+    role: "Analyst"
+    image: "hemi_babu_headshot.jpeg"
+    blurb: "[LinkedIn](https://www.linkedin.com/in/hemibabu/)"
+
   - name: "Emily Shen"
     role: "Student"
     image: "emily_shen_headshot.jpeg"
@@ -49,12 +54,12 @@ members:
     image: "sijia_zhu_headshot.jpg"
     blurb: "[Personal site](https://chesleaz.github.io/sijiazhu.github.io/)"
 
-  - name: "Armaan Chaudhry"
-    role: "Student"
-    image: "armaan_chaudhry_headshot.jpeg"
-    blurb: "[LinkedIn](https://www.linkedin.com/in/armaan-chaudhry/)"
-
 alumni:
   - name: "Paul Hanson, BS"
     role: "Data Analyst"
     image: "paul_hanson_headshot.webp"
+
+  - name: "Armaan Chaudhry"
+    role: "Student"
+    image: "armaan_chaudhry_headshot.jpeg"
+    blurb: "[LinkedIn](https://www.linkedin.com/in/armaan-chaudhry/)"

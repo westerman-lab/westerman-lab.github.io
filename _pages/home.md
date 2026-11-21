@@ -16,7 +16,7 @@ Our research group (led by PI Kenneth Westerman) sits at the intersection of gen
      inside this wrapper rather than shrinking its labels into illegibility. -->
 <div style="overflow-x:auto; -webkit-overflow-scrolling:touch; margin:1.5em 0;">
 <p align="center" style="margin:0;">
-<img src='/images/lab_pipeline.svg' alt='Genetic variation and a modifiable exposure feed into interaction testing at scale; results branch into mechanism and prediction, which together support precision prevention.' style='width:100%; min-width:560px; max-width:720px;'>
+<img src='/images/lab_summary.png' alt='Genetic variation and a modifiable exposure feed into interaction testing at scale; results branch into mechanism and prediction, which together support precision prevention.' style='width:100%; min-width:560px; max-width:720px;'>
 </p>
 </div>
 
