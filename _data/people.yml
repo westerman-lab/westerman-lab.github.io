@@ -41,7 +41,7 @@ members:
 
   - name: "Hemi Babu"
     role: "Analyst"
-    image: "hemi_babu_headshot.jpeg"
+    image: "hemi_babu_headshot.jpg"
     blurb: "[LinkedIn](https://www.linkedin.com/in/hemibabu/)"
 
   - name: "Emily Shen"
@@ -53,6 +53,11 @@ members:
     role: "Student"
     image: "sijia_zhu_headshot.jpg"
     blurb: "[Personal site](https://chesleaz.github.io/sijiazhu.github.io/)"
+
+  - name: "Itsuki Osawa, MD"
+    role: "Student"
+    image: "itsuki_osawa_headshot.png"
+    blurb: ""
 
 alumni:
   - name: "Paul Hanson, BS"
